@@ -24,7 +24,7 @@ Endüstriyel otomasyon araçları ve işletme yazılımları — **Rust**, **Web
 | | Product | What it is | Links |
 |:-:|---|---|---|
 | <img src="plcloud-logo.svg" width="40" /> | **Renstek PLCloud** | Web-based PLC engineering: portal, hardware catalog (S7-200 … S7-1500), ladder editor with drag and drop. Desktop app for Windows, macOS and Linux. *Beta.* | [▶ Open](https://tunagirit.github.io/plcloud/) · [Code](https://github.com/tunagirit/plcloud) · [Download](https://github.com/tunagirit/plcloud/releases) |
-| 🧪 | **Renstek PLCloudSim** | Software PLC simulator written in **Rust**: an IEC 61131-3 Structured Text compiler and a virtual PLC with scan cycle, timers, counters and S7-200 memory. Runs as WebAssembly in the browser or natively. | [▶ Open](https://tunagirit.github.io/plcloudsim/) · [Code](https://github.com/tunagirit/plcloudsim) |
+| <img src="plcloudsim-logo.svg" width="40" /> | **Renstek PLCloudSim** | Software PLC simulator written in **Rust**: an IEC 61131-3 Structured Text compiler and a virtual PLC with scan cycle, timers, counters and S7-200 memory. Runs as WebAssembly in the browser or natively. | [▶ Open](https://tunagirit.github.io/plcloudsim/) · [Code](https://github.com/tunagirit/plcloudsim) |
 | 🏨 | **Renstek PMS** | Hotel management built around the floor plan: reservations, maintenance, housekeeping, rates and guests in one panel. | [▶ Live demo](https://tunagirit.github.io/Renstek-PMS/) · [Code](https://github.com/tunagirit/Renstek-PMS) |
 | 🧾 | **Renstek POS** | Point-of-sale system for shops and restaurants. | *Coming soon* |
 
@@ -49,7 +49,7 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 | | Ürün | Nedir | Bağlantılar |
 |:-:|---|---|---|
 | <img src="plcloud-logo.svg" width="40" /> | **Renstek PLCloud** | Web tabanlı PLC mühendislik platformu: portal, donanım kataloğu (S7-200 … S7-1500), sürükle-bırak ladder editörü. Windows, macOS ve Linux için masaüstü uygulaması. *Beta.* | [▶ Aç](https://tunagirit.github.io/plcloud/) · [Kod](https://github.com/tunagirit/plcloud) · [İndir](https://github.com/tunagirit/plcloud/releases) |
-| 🧪 | **Renstek PLCloudSim** | **Rust** ile yazılmış yazılım PLC simülatörü: IEC 61131-3 Structured Text derleyicisi ve tarama döngüsü, zamanlayıcılar, sayıcılar ve S7-200 belleği olan sanal PLC. Tarayıcıda WebAssembly olarak ya da yerel çalışır. | [▶ Aç](https://tunagirit.github.io/plcloudsim/) · [Kod](https://github.com/tunagirit/plcloudsim) |
+| <img src="plcloudsim-logo.svg" width="40" /> | **Renstek PLCloudSim** | **Rust** ile yazılmış yazılım PLC simülatörü: IEC 61131-3 Structured Text derleyicisi ve tarama döngüsü, zamanlayıcılar, sayıcılar ve S7-200 belleği olan sanal PLC. Tarayıcıda WebAssembly olarak ya da yerel çalışır. | [▶ Aç](https://tunagirit.github.io/plcloudsim/) · [Kod](https://github.com/tunagirit/plcloudsim) |
 | 🏨 | **Renstek PMS** | Kat planı üzerine kurulu otel yönetimi: rezervasyon, bakım, kat hizmetleri, fiyatlar ve misafirler tek panelde. | [▶ Canlı demo](https://tunagirit.github.io/Renstek-PMS/) · [Kod](https://github.com/tunagirit/Renstek-PMS) |
 | 🧾 | **Renstek POS** | Mağaza ve restoranlar için satış noktası (POS) sistemi. | *Yakında* |
 
