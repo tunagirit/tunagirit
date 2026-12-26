@@ -49,16 +49,16 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
-| <img src="pms-logo.svg" width="40" alt="" /> | **Renstek PMS** | Hotel management built around the floor plan: reservations, maintenance, housekeeping, rates and guests in one panel. | ![v0.9.1](https://img.shields.io/badge/v0.9.1-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pms/) · [Code](https://github.com/tunagirit/renstek-pms) · [Download](https://github.com/tunagirit/renstek-pms/releases/latest) |
-| <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Hotel staff app for the phone: housekeeping, maintenance, minibar, lost and found. | ![v0.3.2](https://img.shields.io/badge/v0.3.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pmsm/) · [Code](https://github.com/tunagirit/renstek-pmsm) · [Download](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
-| <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Point of sale for the hotel's restaurant and bars: tables, orders, kitchen tickets, payments, charge to room and end-of-day reports. | ![v0.13.1](https://img.shields.io/badge/v0.13.1-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pos/) · [Code](https://github.com/tunagirit/renstek-pos) · [Download](https://github.com/tunagirit/renstek-pos/releases/latest) |
-| <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Mobile ordering for waiters: open tables, add items and send them to the kitchen; the till sees it instantly. | ![v0.11.1](https://img.shields.io/badge/v0.11.1-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-posm/) · [Code](https://github.com/tunagirit/renstek-posm) · [Download](https://github.com/tunagirit/renstek-posm/releases/latest) |
+| <img src="pms-logo.svg" width="40" alt="" /> | **Renstek PMS** | Hotel management built around the floor plan: reservations, maintenance, housekeeping, rates and guests in one panel. | ![v0.9.2](https://img.shields.io/badge/v0.9.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pms/) · [Code](https://github.com/tunagirit/renstek-pms) · [Download](https://github.com/tunagirit/renstek-pms/releases/latest) |
+| <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Hotel staff app for the phone: housekeeping, maintenance, minibar, lost and found. | ![v0.3.3](https://img.shields.io/badge/v0.3.3-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pmsm/) · [Code](https://github.com/tunagirit/renstek-pmsm) · [Download](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
+| <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Point of sale for the hotel's restaurant and bars: tables, orders, kitchen tickets, payments, charge to room and end-of-day reports. | ![v0.13.2](https://img.shields.io/badge/v0.13.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pos/) · [Code](https://github.com/tunagirit/renstek-pos) · [Download](https://github.com/tunagirit/renstek-pos/releases/latest) |
+| <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Mobile ordering for waiters: open tables, add items and send them to the kitchen; the till sees it instantly. | ![v0.11.2](https://img.shields.io/badge/v0.11.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-posm/) · [Code](https://github.com/tunagirit/renstek-posm) · [Download](https://github.com/tunagirit/renstek-posm/releases/latest) |
 
 ### 🖥️ Server
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
-| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | The local server that connects PMS, PMSM, POS and POSM, one small **Rust** program: works without internet on the business's own network. Windows, macOS, Linux and Raspberry Pi. | ![v0.12.1](https://img.shields.io/badge/v0.12.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-server) · [Download](https://github.com/tunagirit/renstek-server/releases/latest) |
+| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | The local server that connects PMS, PMSM, POS and POSM, one small **Rust** program: works without internet on the business's own network. Windows, macOS, Linux and Raspberry Pi. | ![v0.12.2](https://img.shields.io/badge/v0.12.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-server) · [Download](https://github.com/tunagirit/renstek-server/releases/latest) |
 
 ### 🎯 Darts
 
@@ -97,16 +97,16 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
-| <img src="pms-logo.svg" width="40" alt="" /> | **Renstek PMS** | Kat planı üzerine kurulu otel yönetimi: rezervasyon, bakım, kat hizmetleri, fiyatlar ve misafirler tek panelde. | ![v0.9.1](https://img.shields.io/badge/v0.9.1-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pms/) · [Kod](https://github.com/tunagirit/renstek-pms) · [İndir](https://github.com/tunagirit/renstek-pms/releases/latest) |
-| <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Otel çalışanları için telefon uygulaması: kat hizmetleri, arıza, minibar, kayıp eşya. | ![v0.3.2](https://img.shields.io/badge/v0.3.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pmsm/) · [Kod](https://github.com/tunagirit/renstek-pmsm) · [İndir](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
-| <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Otelin restoranı ve barları için satış noktası: masalar, adisyon, mutfak, ödeme, odaya yazma ve gün sonu raporları. | ![v0.13.1](https://img.shields.io/badge/v0.13.1-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pos/) · [Kod](https://github.com/tunagirit/renstek-pos) · [İndir](https://github.com/tunagirit/renstek-pos/releases/latest) |
-| <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Garsonlar için mobil sipariş: masa aç, ürün ekle, mutfağa gönder; kasa anında görür. | ![v0.11.1](https://img.shields.io/badge/v0.11.1-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-posm/) · [Kod](https://github.com/tunagirit/renstek-posm) · [İndir](https://github.com/tunagirit/renstek-posm/releases/latest) |
+| <img src="pms-logo.svg" width="40" alt="" /> | **Renstek PMS** | Kat planı üzerine kurulu otel yönetimi: rezervasyon, bakım, kat hizmetleri, fiyatlar ve misafirler tek panelde. | ![v0.9.2](https://img.shields.io/badge/v0.9.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pms/) · [Kod](https://github.com/tunagirit/renstek-pms) · [İndir](https://github.com/tunagirit/renstek-pms/releases/latest) |
+| <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Otel çalışanları için telefon uygulaması: kat hizmetleri, arıza, minibar, kayıp eşya. | ![v0.3.3](https://img.shields.io/badge/v0.3.3-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pmsm/) · [Kod](https://github.com/tunagirit/renstek-pmsm) · [İndir](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
+| <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Otelin restoranı ve barları için satış noktası: masalar, adisyon, mutfak, ödeme, odaya yazma ve gün sonu raporları. | ![v0.13.2](https://img.shields.io/badge/v0.13.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pos/) · [Kod](https://github.com/tunagirit/renstek-pos) · [İndir](https://github.com/tunagirit/renstek-pos/releases/latest) |
+| <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Garsonlar için mobil sipariş: masa aç, ürün ekle, mutfağa gönder; kasa anında görür. | ![v0.11.2](https://img.shields.io/badge/v0.11.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-posm/) · [Kod](https://github.com/tunagirit/renstek-posm) · [İndir](https://github.com/tunagirit/renstek-posm/releases/latest) |
 
 ### 🖥️ Sunucu
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
-| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | PMS, PMSM, POS ve POSM’yi birbirine bağlayan yerel sunucu, tek küçük **Rust** programı: işletmenin kendi ağında internetsiz çalışır. Windows, macOS, Linux ve Raspberry Pi. | ![v0.12.1](https://img.shields.io/badge/v0.12.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-server) · [İndir](https://github.com/tunagirit/renstek-server/releases/latest) |
+| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | PMS, PMSM, POS ve POSM’yi birbirine bağlayan yerel sunucu, tek küçük **Rust** programı: işletmenin kendi ağında internetsiz çalışır. Windows, macOS, Linux ve Raspberry Pi. | ![v0.12.2](https://img.shields.io/badge/v0.12.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-server) · [İndir](https://github.com/tunagirit/renstek-server/releases/latest) |
 
 ### 🎯 Dart
 
