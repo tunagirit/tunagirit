@@ -64,8 +64,8 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
-| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | Modern darts scorer written in **Rust**: X01, Cricket, training games, 11-level bots, online play, friends and deep stats. Browser, Android, Windows, macOS and Linux. | ![v0.24.3](https://img.shields.io/badge/v0.24.3-f06c1e) | [▶ Open](https://tunagirit.github.io/ninedarter/) · [Code](https://github.com/tunagirit/ninedarter) · [Download](https://github.com/tunagirit/ninedarter/releases/latest) |
-| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | The same idea for old phones: Android 1.1 – 4.4, fully offline. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Code](https://github.com/tunagirit/ninedarter-legacy) · [Download](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | Modern darts scorer written in **Rust**: X01, Cricket, training games, 11-level bots, online play, friends and deep stats. Browser, Android, Windows, macOS and Linux. | ![v0.24.4](https://img.shields.io/badge/v0.24.4-f06c1e) | [▶ Open](https://tunagirit.github.io/ninedarter/) · [Code](https://github.com/tunagirit/ninedarter) · [Download](https://github.com/tunagirit/ninedarter/releases/latest) |
+| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | The same idea for old phones: Android 1.1 – 4.4, fully offline. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Code](https://github.com/tunagirit/ninedarter-legacy) · [Download](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
 
 ## 🦀 Why Rust
 
@@ -112,8 +112,8 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
-| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | **Rust** ile yazılmış modern dart skor uygulaması: X01, Cricket, antrenman oyunları, 11 seviyeli botlar, çevrim içi maç, arkadaşlar ve ayrıntılı istatistik. Tarayıcı, Android, Windows, macOS ve Linux. | ![v0.24.3](https://img.shields.io/badge/v0.24.3-f06c1e) | [▶ Aç](https://tunagirit.github.io/ninedarter/) · [Kod](https://github.com/tunagirit/ninedarter) · [İndir](https://github.com/tunagirit/ninedarter/releases/latest) |
-| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | Aynı fikrin eski telefonlar için olanı: Android 1.1 – 4.4, tamamen internetsiz. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Kod](https://github.com/tunagirit/ninedarter-legacy) · [İndir](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | **Rust** ile yazılmış modern dart skor uygulaması: X01, Cricket, antrenman oyunları, 11 seviyeli botlar, çevrim içi maç, arkadaşlar ve ayrıntılı istatistik. Tarayıcı, Android, Windows, macOS ve Linux. | ![v0.24.4](https://img.shields.io/badge/v0.24.4-f06c1e) | [▶ Aç](https://tunagirit.github.io/ninedarter/) · [Kod](https://github.com/tunagirit/ninedarter) · [İndir](https://github.com/tunagirit/ninedarter/releases/latest) |
+| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | Aynı fikrin eski telefonlar için olanı: Android 1.1 – 4.4, tamamen internetsiz. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Kod](https://github.com/tunagirit/ninedarter-legacy) · [İndir](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
 
 ## 🦀 Neden Rust
 
