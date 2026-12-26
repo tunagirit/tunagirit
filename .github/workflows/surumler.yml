@@ -1,0 +1,26 @@
+name: Sürümler
+on:
+  schedule:
+    - cron: '23 3 * * *' # her gün, Türkiye saatiyle 06.23
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+permissions:
+  contents: write
+concurrency: surumler
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/surumler.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qam 'Version numbers updated'
+          git push
