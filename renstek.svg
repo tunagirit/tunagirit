@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120">
-  <rect width="520" height="120" rx="18" fill="#F07D19"/>
-  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M38 84h44a14 14 0 0 0 2-27.8A20 20 0 0 0 45 51a16.5 16.5 0 0 0-7 33z" stroke-width="5"/>
-    <path d="M44 69h11M70 69h11M55 61v16M70 61v16" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Renstek mark (from the Renstek brand sheet): orange rounded square, two bars with outward stubs -->
+  <rect width="100" height="100" rx="22" fill="#f06c1e"/>
+  <g fill="#ffffff">
+    <rect x="36" y="22" width="9" height="56" rx="2"/>
+    <rect x="15" y="45.5" width="26" height="9" rx="2"/>
+    <rect x="55" y="22" width="9" height="56" rx="2"/>
+    <rect x="59" y="45.5" width="26" height="9" rx="2"/>
   </g>
-  <text x="128" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#fff" letter-spacing="2">RENSTEK</text>
-  <text x="130" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#fff" opacity="0.92">Automation &amp; software · Otomasyon ve yazılım</text>
 </svg>
