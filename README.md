@@ -37,14 +37,19 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 | <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Hotel staff app for the phone: housekeeping, maintenance, minibar, lost and found. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-pmsm?label=&color=f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pmsm/) · [Code](https://github.com/tunagirit/renstek-pmsm) · [Download](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
 | <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Point of sale for the hotel's restaurant and bars: tables, orders, kitchen tickets, payments, charge to room and end-of-day reports. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-pos?label=&color=f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pos/) · [Code](https://github.com/tunagirit/renstek-pos) · [Download](https://github.com/tunagirit/renstek-pos/releases/latest) |
 | <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Mobile ordering for waiters: open tables, add items and send them to the kitchen; the till sees it instantly. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-posm?label=&color=f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-posm/) · [Code](https://github.com/tunagirit/renstek-posm) · [Download](https://github.com/tunagirit/renstek-posm/releases/latest) |
-| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | The local server that connects them, one small **Rust** program: works without internet on the business's own network. Windows, macOS, Linux and Raspberry Pi. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-server?label=&color=f06c1e) | [Code](https://github.com/tunagirit/renstek-server) · [Download](https://github.com/tunagirit/renstek-server/releases/latest) |
+
+### 🖥️ Server
+
+| | Product | What it is | Version | Links |
+|:-:|---|---|---|---|
+| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | The local server that connects PMS, PMSM, POS and POSM, one small **Rust** program: works without internet on the business's own network. Windows, macOS, Linux and Raspberry Pi. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-server?label=&color=f06c1e) | [Code](https://github.com/tunagirit/renstek-server) · [Download](https://github.com/tunagirit/renstek-server/releases/latest) |
 
 ### 🎯 Darts
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
 | <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | Modern darts scorer written in **Rust**: X01, Cricket, training games, 11-level bots, online play, friends and deep stats. Browser, Android, Windows, macOS and Linux. | ![version](https://img.shields.io/github/v/release/tunagirit/ninedarter?label=&color=f06c1e) | [▶ Open](https://tunagirit.github.io/ninedarter/) · [Code](https://github.com/tunagirit/ninedarter) · [Download](https://github.com/tunagirit/ninedarter/releases/latest) |
-| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter legacy** | The same idea for old phones: Android 1.1 – 4.4, fully offline. |  | [Code](https://github.com/tunagirit/ninedarter-legacy) · [Download](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | The same idea for old phones: Android 1.1 – 4.4, fully offline. |  | [Code](https://github.com/tunagirit/ninedarter-legacy) · [Download](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
 
 ## 🦀 Why Rust
 
@@ -80,14 +85,19 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 | <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Otel çalışanları için telefon uygulaması: kat hizmetleri, arıza, minibar, kayıp eşya. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-pmsm?label=&color=f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pmsm/) · [Kod](https://github.com/tunagirit/renstek-pmsm) · [İndir](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
 | <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Otelin restoranı ve barları için satış noktası: masalar, adisyon, mutfak, ödeme, odaya yazma ve gün sonu raporları. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-pos?label=&color=f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pos/) · [Kod](https://github.com/tunagirit/renstek-pos) · [İndir](https://github.com/tunagirit/renstek-pos/releases/latest) |
 | <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Garsonlar için mobil sipariş: masa aç, ürün ekle, mutfağa gönder; kasa anında görür. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-posm?label=&color=f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-posm/) · [Kod](https://github.com/tunagirit/renstek-posm) · [İndir](https://github.com/tunagirit/renstek-posm/releases/latest) |
-| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | Hepsini birbirine bağlayan yerel sunucu, tek küçük **Rust** programı: işletmenin kendi ağında internetsiz çalışır. Windows, macOS, Linux ve Raspberry Pi. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-server?label=&color=f06c1e) | [Kod](https://github.com/tunagirit/renstek-server) · [İndir](https://github.com/tunagirit/renstek-server/releases/latest) |
+
+### 🖥️ Sunucu
+
+| | Ürün | Nedir | Sürüm | Bağlantılar |
+|:-:|---|---|---|---|
+| <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | PMS, PMSM, POS ve POSM'yi birbirine bağlayan yerel sunucu, tek küçük **Rust** programı: işletmenin kendi ağında internetsiz çalışır. Windows, macOS, Linux ve Raspberry Pi. | ![version](https://img.shields.io/github/v/release/tunagirit/renstek-server?label=&color=f06c1e) | [Kod](https://github.com/tunagirit/renstek-server) · [İndir](https://github.com/tunagirit/renstek-server/releases/latest) |
 
 ### 🎯 Dart
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
 | <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | **Rust** ile yazılmış modern dart skor uygulaması: X01, Cricket, antrenman oyunları, 11 seviyeli botlar, çevrim içi maç, arkadaşlar ve ayrıntılı istatistik. Tarayıcı, Android, Windows, macOS ve Linux. | ![version](https://img.shields.io/github/v/release/tunagirit/ninedarter?label=&color=f06c1e) | [▶ Aç](https://tunagirit.github.io/ninedarter/) · [Kod](https://github.com/tunagirit/ninedarter) · [İndir](https://github.com/tunagirit/ninedarter/releases/latest) |
-| <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter legacy** | Aynı fikrin eski telefonlar için olanı: Android 1.1 – 4.4, tamamen internetsiz. |  | [Kod](https://github.com/tunagirit/ninedarter-legacy) · [İndir](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | Aynı fikrin eski telefonlar için olanı: Android 1.1 – 4.4, tamamen internetsiz. |  | [Kod](https://github.com/tunagirit/ninedarter-legacy) · [İndir](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
 
 ## 🦀 Neden Rust
 
