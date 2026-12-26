@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<path d="M350.17 0L673.83 0C774.66 0 825.07 0 870.54 15L879.35 17.16C938.6 38.73 985.27 85.4 1006.84 144.65L1009 153.46C1024 198.93 1024 249.34 1024 350.17L1024 673.83C1024 774.66 1024 825.07 1009 870.54L1006.84 879.35C985.27 938.6 938.6 985.27 879.35 1006.84L870.54 1009C825.07 1024 774.66 1024 673.83 1024L350.17 1024C249.34 1024 198.93 1024 153.46 1009L144.65 1006.84C85.4 985.27 38.73 938.6 17.16 879.35L15 870.54C0 825.07 0 774.66 0 673.83L0 350.17C0 249.34 0 198.93 15 153.46L17.16 144.65C38.73 85.4 85.4 38.73 144.65 17.16L153.46 15C198.93 0 249.34 0 350.17 0Z" fill="#F26B1D"/>
+<g transform="translate(0,0) scale(1.0)">
+<path d="M182.0,512 L332.0,512" fill="none" stroke="#FFFFFF" stroke-width="66" stroke-linecap="round"/>
+<path d="M377.8,404.1 A150,150 0 0 0 377.8,619.9" fill="none" stroke="#FFFFFF" stroke-width="66" stroke-linecap="round"/>
+<path d="M586.2,619.9 A150,150 0 0 0 586.2,404.1" fill="none" stroke="#FFFFFF" stroke-width="66" stroke-linecap="round"/>
+<path d="M659.1,695.4 A255,255 0 0 0 659.1,328.6" fill="none" stroke="#FFFFFF" stroke-width="66" stroke-linecap="round"/>
+<path d="M732.1,771.0 A360,360 0 0 0 732.1,253.0" fill="none" stroke="#FFFFFF" stroke-width="66" stroke-linecap="round"/>
+</g>
+</svg>

@@ -53,19 +53,23 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 | <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Hotel staff app for the phone: housekeeping, maintenance, minibar, lost and found. | ![v0.3.3](https://img.shields.io/badge/v0.3.3-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pmsm/) · [Code](https://github.com/tunagirit/renstek-pmsm) · [Download](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
 | <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Point of sale for the hotel's restaurant and bars: tables, orders, kitchen tickets, payments, charge to room and end-of-day reports. | ![v0.13.2](https://img.shields.io/badge/v0.13.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-pos/) · [Code](https://github.com/tunagirit/renstek-pos) · [Download](https://github.com/tunagirit/renstek-pos/releases/latest) |
 | <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Mobile ordering for waiters: open tables, add items and send them to the kitchen; the till sees it instantly. | ![v0.11.2](https://img.shields.io/badge/v0.11.2-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-posm/) · [Code](https://github.com/tunagirit/renstek-posm) · [Download](https://github.com/tunagirit/renstek-posm/releases/latest) |
+| <img src="menu-logo.svg" width="40" alt="" /> | **Renstek Menu** | QR menu for guests: scan the code on the table and the menu opens on the phone. Products and prices come from the POS. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [▶ Open](https://tunagirit.github.io/renstek-menu/) · [Code](https://github.com/tunagirit/renstek-menu) |
 
-### 🖥️ Server
+### 🖥️ Server & desktop
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
 | <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | The local server that connects PMS, PMSM, POS and POSM, one small **Rust** program: works without internet on the business's own network. Windows, macOS, Linux and Raspberry Pi. | ![v0.12.2](https://img.shields.io/badge/v0.12.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-server) · [Download](https://github.com/tunagirit/renstek-server/releases/latest) |
+| <img src="launcher-logo.svg" width="40" alt="" /> | **Renstek Launcher** | Installs, opens and updates every Renstek app from one window. Windows. | ![v0.3.1](https://img.shields.io/badge/v0.3.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-launcher) · [Download](https://github.com/tunagirit/renstek-launcher/releases/latest) |
+| <img src="announce-logo.svg" width="40" alt="" /> | **Renstek Announce** | Scheduled school bells and announcements, with ready-made sounds and a phone remote. Windows, macOS, Linux and Android. | ![v0.2.1](https://img.shields.io/badge/v0.2.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-announce) · [Download](https://github.com/tunagirit/renstek-announce/releases/latest) |
 
-### 🎯 Darts
+### 🎯 Games
 
 | | Product | What it is | Version | Links |
 |:-:|---|---|---|---|
 | <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | Modern darts scorer written in **Rust**: X01, Cricket, training games, 11-level bots, online play, friends and deep stats. Browser, Android, Windows, macOS and Linux. | ![v0.24.4](https://img.shields.io/badge/v0.24.4-f06c1e) | [▶ Open](https://tunagirit.github.io/ninedarter/) · [Code](https://github.com/tunagirit/ninedarter) · [Download](https://github.com/tunagirit/ninedarter/releases/latest) |
 | <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | The same idea for old phones: Android 1.1 – 4.4, fully offline. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Code](https://github.com/tunagirit/ninedarter-legacy) · [Download](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="sudoku-logo.svg" width="40" alt="" /> | **Renstek Sudoku** | Plain, ad-free, offline sudoku: four levels, 82 languages. Android. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-sudoku) · [Download](https://github.com/tunagirit/renstek-sudoku/releases/latest) |
 
 ## 🦀 Why Rust
 
@@ -101,19 +105,23 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 | <img src="pmsm-logo.svg" width="40" alt="" /> | **Renstek PMSM** | Otel çalışanları için telefon uygulaması: kat hizmetleri, arıza, minibar, kayıp eşya. | ![v0.3.3](https://img.shields.io/badge/v0.3.3-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pmsm/) · [Kod](https://github.com/tunagirit/renstek-pmsm) · [İndir](https://github.com/tunagirit/renstek-pmsm/releases/latest) |
 | <img src="pos-logo.svg" width="40" alt="" /> | **Renstek POS** | Otelin restoranı ve barları için satış noktası: masalar, adisyon, mutfak, ödeme, odaya yazma ve gün sonu raporları. | ![v0.13.2](https://img.shields.io/badge/v0.13.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-pos/) · [Kod](https://github.com/tunagirit/renstek-pos) · [İndir](https://github.com/tunagirit/renstek-pos/releases/latest) |
 | <img src="posm-logo.svg" width="40" alt="" /> | **Renstek POSM** | Garsonlar için mobil sipariş: masa aç, ürün ekle, mutfağa gönder; kasa anında görür. | ![v0.11.2](https://img.shields.io/badge/v0.11.2-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-posm/) · [Kod](https://github.com/tunagirit/renstek-posm) · [İndir](https://github.com/tunagirit/renstek-posm/releases/latest) |
+| <img src="menu-logo.svg" width="40" alt="" /> | **Renstek Menu** | Misafir için QR menü: masadaki kodu okut, menü telefonda açılsın. Ürün ve fiyatlar POS'tan gelir. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [▶ Aç](https://tunagirit.github.io/renstek-menu/) · [Kod](https://github.com/tunagirit/renstek-menu) |
 
-### 🖥️ Sunucu
+### 🖥️ Sunucu ve masaüstü
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
 | <img src="server-logo.svg" width="40" alt="" /> | **Renstek Server** | PMS, PMSM, POS ve POSM’yi birbirine bağlayan yerel sunucu, tek küçük **Rust** programı: işletmenin kendi ağında internetsiz çalışır. Windows, macOS, Linux ve Raspberry Pi. | ![v0.12.2](https://img.shields.io/badge/v0.12.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-server) · [İndir](https://github.com/tunagirit/renstek-server/releases/latest) |
+| <img src="launcher-logo.svg" width="40" alt="" /> | **Renstek Launcher** | Bütün Renstek uygulamalarını tek pencereden kurar, açar ve günceller. Windows. | ![v0.3.1](https://img.shields.io/badge/v0.3.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-launcher) · [İndir](https://github.com/tunagirit/renstek-launcher/releases/latest) |
+| <img src="announce-logo.svg" width="40" alt="" /> | **Renstek Announce** | Saatli okul zili ve anons; hazır sesler ve telefondan kumanda. Windows, macOS, Linux ve Android. | ![v0.2.1](https://img.shields.io/badge/v0.2.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-announce) · [İndir](https://github.com/tunagirit/renstek-announce/releases/latest) |
 
-### 🎯 Dart
+### 🎯 Oyunlar
 
 | | Ürün | Nedir | Sürüm | Bağlantılar |
 |:-:|---|---|---|---|
 | <img src="ninedarter-logo.svg" width="40" alt="" /> | **ninedarter** | **Rust** ile yazılmış modern dart skor uygulaması: X01, Cricket, antrenman oyunları, 11 seviyeli botlar, çevrim içi maç, arkadaşlar ve ayrıntılı istatistik. Tarayıcı, Android, Windows, macOS ve Linux. | ![v0.24.4](https://img.shields.io/badge/v0.24.4-f06c1e) | [▶ Aç](https://tunagirit.github.io/ninedarter/) · [Kod](https://github.com/tunagirit/ninedarter) · [İndir](https://github.com/tunagirit/ninedarter/releases/latest) |
 | <img src="ninedarter-legacy-logo.svg" width="40" alt="" /> | **ninedarter legacy** | Aynı fikrin eski telefonlar için olanı: Android 1.1 – 4.4, tamamen internetsiz. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Kod](https://github.com/tunagirit/ninedarter-legacy) · [İndir](https://github.com/tunagirit/ninedarter-legacy/releases/latest) |
+| <img src="sudoku-logo.svg" width="40" alt="" /> | **Renstek Sudoku** | Sade, reklamsız, internetsiz sudoku: dört seviye, 82 dil. Android. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-sudoku) · [İndir](https://github.com/tunagirit/renstek-sudoku/releases/latest) |
 
 ## 🦀 Neden Rust
 
@@ -129,6 +137,7 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 <img src="https://github-readme-stats.vercel.app/api?username=tunagirit&show_icons=true&hide_border=true&title_color=f06c1e&icon_color=f06c1e" height="150" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tunagirit&layout=compact&hide_border=true&title_color=f06c1e" height="150" alt="Top languages" />
 
-**Renstek** · 🇹🇷 Made in Türkiye
+**Renstek** · 🇹🇷 Made in Türkiye<br/>
+© 2026 Renstek · **All rights reserved / Tüm hakları saklıdır.**
 
 </div>
