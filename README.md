@@ -73,7 +73,7 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 | <img src="solitaire-logo.svg" width="40" alt="" /> | **Renstek Solitaire** | Plain, ad-free, offline solitaire: draw one or three, every deal can be won, 82 languages. Android. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-solitaire) · [Download](https://github.com/tunagirit/renstek-solitaire/releases/latest) |
 | <img src="mahjong-logo.svg" width="40" alt="" /> | **Renstek Mahjong** | Plain, ad-free, offline mahjong solitaire: four levels, always solvable, 82 languages. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Code](https://github.com/tunagirit/renstek-mahjong) · [Download](https://github.com/tunagirit/renstek-mahjong/releases/latest) |
 | <img src="gem-match-logo.svg" width="40" alt="" /> | **Renstek Gem Match** | Plain, ad-free, offline match-3: endless levels, a relaxed mode, 82 languages. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Code](https://github.com/tunagirit/renstek-gem-match) · [Download](https://github.com/tunagirit/renstek-gem-match/releases/latest) |
-| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Installs, opens and updates Renstek games from one place. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Code](https://github.com/tunagirit/renstek-game-launcher) |
+| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Installs, opens and updates Renstek games from one place. Android. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-game-launcher) |
 
 ## 🦀 Why Rust
 
@@ -129,7 +129,7 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 | <img src="solitaire-logo.svg" width="40" alt="" /> | **Renstek Solitaire** | Sade, reklamsız, internetsiz solitaire: tek ya da üç kart, her el kazanılabilir, 82 dil. Android. | ![v0.1.1](https://img.shields.io/badge/v0.1.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-solitaire) · [İndir](https://github.com/tunagirit/renstek-solitaire/releases/latest) |
 | <img src="mahjong-logo.svg" width="40" alt="" /> | **Renstek Mahjong** | Sade, reklamsız, internetsiz mahjong: dört seviye, hep çözülebilir, 82 dil. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Kod](https://github.com/tunagirit/renstek-mahjong) · [İndir](https://github.com/tunagirit/renstek-mahjong/releases/latest) |
 | <img src="gem-match-logo.svg" width="40" alt="" /> | **Renstek Gem Match** | Sade, reklamsız, internetsiz taş eşleştirme: bitmeyen bölümler, rahat mod, 82 dil. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Kod](https://github.com/tunagirit/renstek-gem-match) · [İndir](https://github.com/tunagirit/renstek-gem-match/releases/latest) |
-| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Renstek oyunlarını tek yerden yükler, açar ve günceller. Android. | ![v0.1.0](https://img.shields.io/badge/v0.1.0-f06c1e) | [Kod](https://github.com/tunagirit/renstek-game-launcher) |
+| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Renstek oyunlarını tek yerden yükler, açar ve günceller. Android. | ![v0.1.2](https://img.shields.io/badge/v0.1.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-game-launcher) |
 
 ## 🦀 Neden Rust
 
