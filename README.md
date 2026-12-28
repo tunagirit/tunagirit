@@ -80,7 +80,7 @@ Endüstriyel otomasyon araçları, otel ve restoran yazılımları ve uygulamala
 | <img src="chess-logo.svg" width="40" alt="" /> | **Renstek Chess** | Plain, ad-free, offline chess: four computer levels, two players, hints, 82 languages. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-chess) · [Download](https://github.com/tunagirit/renstek-chess/releases/latest) |
 | <img src="block-fit-logo.svg" width="40" alt="" /> | **Renstek Block Fit** | Plain, ad-free, offline block puzzle: three board sizes, fair pieces, undo, 82 languages. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-block-fit) · [Download](https://github.com/tunagirit/renstek-block-fit/releases/latest) |
 | <img src="snake-logo.svg" width="40" alt="" /> | **Renstek Snake** | Plain, ad-free, offline snake game: swipe to turn, four levels, 82 languages. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Code](https://github.com/tunagirit/renstek-snake) · [Download](https://github.com/tunagirit/renstek-snake/releases/latest) |
-| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Installs, opens and updates Renstek games from one place. Android. | ![v0.3.0](https://img.shields.io/badge/v0.3.0-f06c1e) | [Code](https://github.com/tunagirit/renstek-game-launcher) |
+| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Installs, opens and updates Renstek games from one place. Android. | ![v0.4.1](https://img.shields.io/badge/v0.4.1-f06c1e) | [Code](https://github.com/tunagirit/renstek-game-launcher) |
 
 ## 🦀 Why Rust
 
@@ -143,7 +143,7 @@ PLCloud (TypeScript + React)  ──JSON-RPC──▶  PLCloudSim (Rust)
 | <img src="chess-logo.svg" width="40" alt="" /> | **Renstek Chess** | Sade, reklamsız, internetsiz satranç: dört zorluk, iki kişilik oyun, ipucu, 82 dil. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-chess) · [İndir](https://github.com/tunagirit/renstek-chess/releases/latest) |
 | <img src="block-fit-logo.svg" width="40" alt="" /> | **Renstek Block Fit** | Sade, reklamsız, internetsiz blok bulmacası: üç tahta boyutu, adil parçalar, geri alma, 82 dil. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-block-fit) · [İndir](https://github.com/tunagirit/renstek-block-fit/releases/latest) |
 | <img src="snake-logo.svg" width="40" alt="" /> | **Renstek Snake** | Sade, reklamsız, internetsiz yılan oyunu: kaydırarak dönüş, dört zorluk, 82 dil. Android. | ![v0.2.2](https://img.shields.io/badge/v0.2.2-f06c1e) | [Kod](https://github.com/tunagirit/renstek-snake) · [İndir](https://github.com/tunagirit/renstek-snake/releases/latest) |
-| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Renstek oyunlarını tek yerden yükler, açar ve günceller. Android. | ![v0.3.0](https://img.shields.io/badge/v0.3.0-f06c1e) | [Kod](https://github.com/tunagirit/renstek-game-launcher) |
+| <img src="game-launcher-logo.svg" width="40" alt="" /> | **Renstek Game Launcher** | Renstek oyunlarını tek yerden yükler, açar ve günceller. Android. | ![v0.4.1](https://img.shields.io/badge/v0.4.1-f06c1e) | [Kod](https://github.com/tunagirit/renstek-game-launcher) |
 
 ## 🦀 Neden Rust
 
